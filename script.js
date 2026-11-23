@@ -6,10 +6,10 @@ const PROJECTS = [
     stack: 'FastAPI  ·  PostgreSQL  ·  React',
     images: ['assets/gamesite-1.jpg', 'assets/gamesite-2.jpg', 'assets/gamesite-3.jpg', 'assets/gamesite-4.jpg'],
     demo: {
-      enabled: false,
+      enabled: true,
       type: 'modal',
-      siteUrl: 'https://example.com',
-      login: 'demo@game.site',
+      siteUrl: 'https://game.dixes.online',
+      login: 'demo',
       password: 'demo1234',
       text: 'Можно начать с нуля и пройти путь с первого уровня, а можно сразу зайти за героя, прокачанного на максимум, и пощупать всё: магазин, кейсы, мини-игры, квесты.'
     }
@@ -36,9 +36,9 @@ const PROJECTS = [
     stack: 'aiogram  ·  FastAPI  ·  SQLite',
     images: ['assets/bot-1.png', 'assets/bot-2.png', 'assets/bot-3.png', 'assets/bot-4.png'],
     demo: {
-      enabled: false,
+      enabled: true,
       type: 'redirect',
-      url: 'https://t.me/example_bot'
+      url: 'https://t.me/DixesTelegramBot'
     }
   }
 ];
