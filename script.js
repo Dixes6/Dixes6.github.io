@@ -6,7 +6,7 @@ const PROJECTS = [
     stack: 'FastAPI  ·  PostgreSQL  ·  React',
     images: ['assets/gamesite-1.jpg', 'assets/gamesite-2.jpg', 'assets/gamesite-3.jpg', 'assets/gamesite-4.jpg'],
     demo: {
-      enabled: true,
+      enabled: false,
       type: 'modal',
       siteUrl: 'https://game.dixes.online',
       login: 'demo',
